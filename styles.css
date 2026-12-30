@@ -1,0 +1,517 @@
+/* ---------- GENERAL ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Hanken Grotesk", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.54;
+    color: #000;
+    background-color: #fff;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 500;
+    letter-spacing: -0.02em;
+}
+
+/* Centra el contenido y evita que se estire en pantallas grandes */
+.contenedor {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+/* ---------- BOTONES ---------- */
+
+.boton {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    min-height: 40px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 40px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    text-align: center;
+    cursor: pointer;
+}
+
+.boton-negro {
+    background-color: #000;
+    color: #fff;
+}
+
+.boton-negro:hover {
+    background-color: #333;
+}
+
+.boton-gris {
+    background-color: #f5f5f5;
+    color: #000;
+}
+
+.boton-gris:hover {
+    background-color: #e8e8e8;
+}
+
+.boton-icono {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: transparent;
+    color: #666;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.boton-icono:hover {
+    background-color: #f5f5f5;
+}
+
+/* ---------- HEADER ---------- */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #fff;
+}
+
+.header-contenido {
+    display: flex;
+    align-items: center;
+    height: 64px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 48px;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.logo i {
+    display: flex;
+    font-size: 24px;
+}
+
+.nav-lista {
+    display: flex;
+    gap: 32px;
+    margin-right: 32px;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.nav-lista a:hover {
+    color: #666;
+}
+
+.header-botones {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.header-botones .boton {
+    min-height: 36px;
+}
+
+/* El menu solo se ve en tablet y celular */
+.menu {
+    display: none;
+}
+
+.menu summary {
+    list-style: none;
+}
+
+.menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.menu-panel {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    max-height: calc(100vh - 64px);
+    padding: 16px 32px 32px;
+    overflow-y: auto;
+    background-color: #fff;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.menu-panel a {
+    display: block;
+    padding: 10px 0;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* ---------- HERO ---------- */
+
+.anuncio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    min-height: 48px;
+    padding: 12px 14px 12px 20px;
+    border-radius: 8px;
+    background-color: #040e1c;
+    background-image: url("https://images.ctfassets.net/kftzwdyauwt9/sYHbQZUUL7SXgkYdnkdmu/652033267ad10ec2dd96625a3c173fd8/astra-stars.webp");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    font-size: 14px;
+}
+
+.anuncio strong {
+    margin: 0 4px;
+    font-weight: 600;
+}
+
+.anuncio-detalle {
+    color: #ccc;
+}
+
+.etiqueta {
+    display: inline-block;
+    padding: 1px 8px;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #000;
+}
+
+.anuncio-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.hero-contenido {
+    display: flex;
+    align-items: flex-end;
+    gap: 48px;
+    margin-top: 16px;
+}
+
+.hero-texto,
+.hero-imagen {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-imagen {
+    border-radius: 8px;
+}
+
+.hero-categoria {
+    margin-bottom: 16px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.hero h1 {
+    margin-bottom: 24px;
+    font-size: 64px;
+    line-height: 1;
+}
+
+.hero-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 32px;
+}
+
+/* ---------- SOLUCIONES ---------- */
+
+.soluciones {
+    margin-top: 80px;
+}
+
+.soluciones-titulo {
+    max-width: 700px;
+    margin: 0 auto 24px;
+    text-align: center;
+}
+
+.soluciones-titulo h2 {
+    margin-bottom: 24px;
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.soluciones-titulo p {
+    max-width: 530px;
+    margin: 0 auto;
+}
+
+.tarjetas {
+    display: flex;
+    gap: 24px;
+}
+
+.tarjeta {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+}
+
+.tarjeta img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.tarjeta-texto {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 0 12px 12px;
+    font-size: 14px;
+    line-height: 1.64;
+}
+
+.tarjeta h3 {
+    margin-bottom: 8px;
+    font-size: 24px;
+    line-height: 1.1;
+}
+
+.tarjeta p {
+    margin-bottom: 16px;
+    font-style: italic;
+}
+
+.tarjeta ul {
+    margin-bottom: 48px;
+    padding-left: 16px;
+    list-style: disc;
+}
+
+.tarjeta li {
+    margin-bottom: 4px;
+}
+
+/* Empuja el boton hacia abajo para que queden todos alineados */
+.tarjeta .boton {
+    margin-top: auto;
+}
+
+/* ---------- FOOTER ---------- */
+
+.footer {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 80px;
+    padding-bottom: 24px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Los costados ocupan lo mismo, asi el texto queda en el centro */
+.redes,
+.footer-idioma {
+    display: flex;
+    flex: 1;
+}
+
+.redes {
+    gap: 12px;
+}
+
+.redes a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 28px;
+    height: 28px;
+    font-size: 18px;
+}
+
+.redes a:hover {
+    color: #666;
+}
+
+.copyright {
+    text-align: center;
+}
+
+.copyright a {
+    margin-left: 4px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer-idioma {
+    justify-content: flex-end;
+}
+
+.footer-idioma span {
+    color: #666;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+/* Tablet y notebooks chicas */
+@media (max-width: 1220px) {
+    .nav {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .logo {
+        margin-right: auto;
+    }
+
+    .header-botones {
+        margin: 0 8px;
+    }
+
+    .hero-contenido {
+        align-items: flex-start;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+        line-height: 1.1;
+    }
+
+    .soluciones-titulo h2 {
+        font-size: 40px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 767px) {
+    .contenedor {
+        padding: 0 24px;
+    }
+
+    .header-contenido {
+        height: 54px;
+    }
+
+    .header-botones {
+        display: none;
+    }
+
+    .menu-panel {
+        top: 54px;
+        max-height: calc(100vh - 54px);
+        padding: 16px 24px 32px;
+    }
+
+    .anuncio {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding-left: 20px;
+    }
+
+    .hero-contenido {
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 40px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .hero-botones {
+        justify-content: center;
+    }
+
+    .soluciones {
+        margin-top: 64px;
+    }
+
+    .soluciones-titulo h2 {
+        font-size: 32px;
+        line-height: 1.1;
+    }
+
+    .tarjetas {
+        flex-direction: column;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 28px;
+        padding-bottom: 32px;
+    }
+
+    .redes {
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .redes a {
+        font-size: 24px;
+    }
+}
+
+/* Celulares muy chicos */
+@media (max-width: 360px) {
+    .contenedor {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .soluciones-titulo h2 {
+        font-size: 28px;
+    }
+}
